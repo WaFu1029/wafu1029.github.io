@@ -22,11 +22,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font-sa
 main{padding:0 max(2vw,16px) 40px;display:flex;flex-direction:column;align-items:flex-end}
 .top h1{font-weight:500}
 p.lede{color:var(--mute);margin:0 0 24px;max-width:55ch}
-/* Right-aligned list: each item is one link, title over a dimmed line. */
+/* Right-aligned list of links. */
 ul.items{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap);justify-items:end}
-ul.items a{display:grid;gap:2px;justify-items:end;color:inherit;text-decoration:none;max-width:48ch}
+ul.items a{color:inherit;text-decoration:none}
 ul.items b{font-size:22px;font-weight:500;line-height:1.2}
-ul.items span{color:var(--mute)}
 ul.items a:hover b{color:var(--mute)}
 ul.items a:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:2px}
 </style>
@@ -36,9 +35,9 @@ ul.items a:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-
 <main>
   <p class="lede">my scratchpad portfolio</p>
   <ul class="items">
-    <li><a href="/design-tools/"><b>Design tools</b><span>Small browser tools that get the job done: PNG to ASCII, a design-rules spec, and the Webby Catalogue.</span></a></li>
-    <li><a href="/mantis/"><b>Mantis redesign</b><span>A redesign concept for Mantis Biotech, built in Next.js. Unofficial; not affiliated with Mantis.</span></a></li>
-    <li><a href="/findash/"><b>FinDash redesign</b><span>A redesign concept for FinDash's site for financial advisors. Unofficial; not affiliated with FinDash.</span></a></li>
+    <li><a href="/design-tools/"><b>Design tools</b></a></li>
+    <li><a href="/mantis/"><b>Mantis redesign</b></a></li>
+    <li><a href="/findash/"><b>FinDash redesign</b></a></li>
   </ul>
 </main>
 </body>
