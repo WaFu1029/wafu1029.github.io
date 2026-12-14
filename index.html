@@ -18,64 +18,28 @@
 <style>
 :root{--bg:var(--gray-bg-1);--ink:var(--gray-text);--mute:var(--gray-text-dim);--acc:var(--selected)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font-sans);letter-spacing:var(--tracking)}
-main{padding:0 max(2vw,16px) 40px}
-p.lede{color:var(--mute);margin:0 0 24px;max-width:55ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:var(--gap)}
-/* Cards share row tracks (subgrid), so previews, titles and descriptions line up across a row. */
-a.card{display:grid;grid-row:span 3;grid-template-rows:subgrid;gap:var(--gap);background:var(--gray-section);border-radius:var(--radius-panel);padding:var(--gap);color:inherit;text-decoration:none}
-a.card:hover{background:var(--gray-el-bg-hover)}
-a.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-a.card pre{display:grid;place-items:center;margin:0;font:clamp(11px,1.3vw,15px)/1.1 var(--font-mono);letter-spacing:0;background:repeating-linear-gradient(var(--pid-bg) 0 2.2em,transparent 2.2em 4.4em);padding:2.2em 12px;border-radius:var(--radius-tile);overflow:hidden}
-a.card b{font-size:22px;font-weight:500;line-height:1.2}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font-sans);letter-spacing:var(--tracking);text-align:right}
+main{padding:0 max(2vw,16px) 40px;display:flex;flex-direction:column;align-items:flex-end}
 .top h1{font-weight:500}
-a.card span{color:var(--mute);font-size:16px;max-width:48ch}
+p.lede{color:var(--mute);margin:0 0 24px;max-width:55ch}
+/* Right-aligned list: each item is one link, title over a dimmed line. */
+ul.items{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap);justify-items:end}
+ul.items a{display:grid;gap:2px;justify-items:end;color:inherit;text-decoration:none;max-width:48ch}
+ul.items b{font-size:22px;font-weight:500;line-height:1.2}
+ul.items span{color:var(--mute)}
+ul.items a:hover b{color:var(--mute)}
+ul.items a:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:2px}
 </style>
 </head>
 <body>
 <header class="top"><h1>Warren Fu</h1></header>
 <main>
   <p class="lede">my scratchpad portfolio</p>
-  <div class="grid">
-    <a class="card" href="/design-tools/">
-<pre aria-hidden="true">.------------. .------------. .------------.
-|  #%%*=-.   | |  RULES     | |  45 sites  |
-| %@%%##*+:  | |  ========  | |  ------    |
-|  :*##*=.   | |  [1] ...   | |  Linear  > |
-|    -=:     | |  [2] ...   | |  Stripe  v |
-|            | |  [3] ...   | |  Vercel  > |
-'------------' '------------' '------------'
-   ascii           spec           webby</pre>
-      <b>Design tools</b>
-      <span>Small browser tools that get the job done: PNG to ASCII, a design-rules spec, and the Webby Catalogue.</span>
-    </a>
-    <a class="card" href="/mantis/">
-<pre aria-hidden="true">.------------------------------------------.
-| [M] Mantis      Vision  Roles  [ Apply ] |
-|------------------------------------------|
-|                     .  :  .   *   .      |
-|  Predictive models    .:*#*:.   .        |
-|  of human beings     :#%@@%#:      .     |
-|                       *%@@%*   .         |
-|  [ Read our manifesto -&gt; ]  .*%%*.       |
-'------------------------------------------'</pre>
-      <b>Mantis redesign</b>
-      <span>A redesign concept for Mantis Biotech, built in Next.js. Unofficial; not affiliated with Mantis.</span>
-    </a>
-    <a class="card" href="/findash/">
-<pre aria-hidden="true">.------------------------------------------.
-| FinDash ##                  [ Sign in ]  |
-|------------------------------------------|
-|  Run your firm        One workspace for  |
-|  with clarity         planning and CRM   |
-|                    [ Free trial ][ Demo ]|
-|  .--------. .--------. .--------.        |
-|  | tasks  | | $0.0M  | | assist |        |
-'------------------------------------------'</pre>
-      <b>FinDash redesign</b>
-      <span>A redesign concept for FinDash's site for financial advisors. Unofficial; not affiliated with FinDash.</span>
-    </a>
-  </div>
+  <ul class="items">
+    <li><a href="/design-tools/"><b>Design tools</b><span>Small browser tools that get the job done: PNG to ASCII, a design-rules spec, and the Webby Catalogue.</span></a></li>
+    <li><a href="/mantis/"><b>Mantis redesign</b><span>A redesign concept for Mantis Biotech, built in Next.js. Unofficial; not affiliated with Mantis.</span></a></li>
+    <li><a href="/findash/"><b>FinDash redesign</b><span>A redesign concept for FinDash's site for financial advisors. Unofficial; not affiliated with FinDash.</span></a></li>
+  </ul>
 </main>
 </body>
 </html>
